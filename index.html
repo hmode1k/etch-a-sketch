@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Etch-A-Sketch</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Etch-A-Sketch</h1>
+        <div class="btns">
+            <button onclick="resize()">Resize</button>
+            <button onclick="erase()">Erase</button>
+            <button id="greyScale" onclick="changeColor('greyScale')">greyscale</button>
+            <button id="rainbow" onclick="changeColor('rainbow')">rainbow</button>
+            <input id="color-picker" type="color" name="color">
+        </div>
+        <div class="grid-container" id="grid-container">
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
